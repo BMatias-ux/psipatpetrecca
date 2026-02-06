@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Seguimiento - Proyecto Psi Pat Petrecca</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🎯 Sistema de Seguimiento</h1>
+                <p class="subtitle">Proyecto de Transformación Digital - Psi Pat Petrecca</p>
+            </div>
+            <div class="header-meta">
+                <span class="date">📅 6 de Febrero, 2026</span>
+                <span class="status-indicator">🟢 En progreso</span>
+            </div>
+        </header>
+
+        <!-- Executive Summary -->
+        <section class="executive-summary">
+            <h2>📋 Resumen Ejecutivo</h2>
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <h3>Participantes</h3>
+                    <ul class="participants-list">
+                        <li>👤 Patricia Petrecca - Titular de la práctica</li>
+                        <li>💻 Matias Benni - Desarrollador Web / PM</li>
+                        <li>📱 Mario Eugenia - Content Manager / Community Manager</li>
+                    </ul>
+                </div>
+                <div class="summary-card">
+                    <h3>Objetivo de la Reunión</h3>
+                    <p>Coordinar la implementación de la estrategia digital integral: códigos de descuento, optimización web, contenido para redes sociales y automatización con IA.</p>
+                </div>
+                <div class="summary-card">
+                    <h3>Decisiones Clave</h3>
+                    <ul class="key-decisions">
+                        <li>✓ Estructura de códigos definida: "pasos", "vampiro", "encontrate"</li>
+                        <li>✓ Banner promocional de súper combo en homepage</li>
+                        <li>✓ Paleta violeta/lila para identidad visual en redes</li>
+                        <li>✓ Uso de IA (Sora 2) para automatización de contenido</li>
+                        <li>✓ Implementación de hooks y música en tendencia</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress Indicator -->
+        <section class="progress-section">
+            <h2>📊 Progreso General</h2>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-stats">
+                    <div class="stat">
+                        <span class="stat-number" id="totalTasks">0</span>
+                        <span class="stat-label">Total</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number stat-pending" id="pendingTasks">0</span>
+                        <span class="stat-label">Pendientes</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number stat-progress" id="inProgressTasks">0</span>
+                        <span class="stat-label">En progreso</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number stat-completed" id="completedTasks">0</span>
+                        <span class="stat-label">Completadas</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Task Management -->
+        <section class="task-section">
+            <div class="section-header">
+                <h2>📝 Gestión de Tareas</h2>
+                <button class="btn-primary" id="addTaskBtn">+ Nueva Tarea</button>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="pending">Pendientes</button>
+                <button class="filter-btn" data-filter="in-progress">En progreso</button>
+                <button class="filter-btn" data-filter="completed">Completadas</button>
+                <div class="filter-separator"></div>
+                <button class="filter-btn" data-filter="high">Alta prioridad</button>
+            </div>
+
+            <!-- Task List -->
+            <div class="task-list" id="taskList"></div>
+        </section>
+
+        <!-- Key Points Section -->
+        <section class="key-points-section">
+            <h2>🔍 Puntos Importantes</h2>
+            <div class="key-points-grid">
+                <div class="key-point-card risks">
+                    <h3>⚠️ Riesgos Detectados</h3>
+                    <ul>
+                        <li>Tamaño de texto insuficiente en algunos reels (puede afectar legibilidad)</li>
+                        <li>Falta de contenido orgánico suficiente antes de inversión publicitaria</li>
+                        <li>Necesidad de validación técnica del test de IA antes de publicar</li>
+                    </ul>
+                </div>
+                <div class="key-point-card dependencies">
+                    <h3>🔗 Dependencias Críticas</h3>
+                    <ul>
+                        <li>Test gratuito depende de contenido final del libro de amor</li>
+                        <li>Banner web requiere decisión de imágenes por Patricia</li>
+                        <li>Canal YouTube depende de finalización de estructura web</li>
+                        <li>Contenido amor en redes requiere material de Patricia antes del martes</li>
+                    </ul>
+                </div>
+                <div class="key-point-card milestones">
+                    <h3>🎯 Próximos Hitos</h3>
+                    <ul>
+                        <li><strong>Martes próximo:</strong> Inicio de campaña "amor" en redes</li>
+                        <li><strong>14 de febrero:</strong> Post especial San Valentín con portada libro</li>
+                        <li><strong>Corto plazo:</strong> Finalización de página web y test</li>
+                        <li><strong>Mediano plazo:</strong> Apertura canal YouTube con IA</li>
+                    </ul>
+                </div>
+                <div class="key-point-card next-meeting">
+                    <h3>📅 Próxima Reunión</h3>
+                    <ul>
+                        <li><strong>Cuándo:</strong> Principios de próxima semana (llamada corta)</li>
+                        <li><strong>Objetivo:</strong> Revisar avance de implementaciones</li>
+                        <li><strong>Temas pendientes:</strong>
+                            <ul>
+                                <li>Estado códigos de descuento en libros</li>
+                                <li>Validación test amor</li>
+                                <li>Review contenido redes y engagement</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strategy Notes -->
+        <section class="strategy-section">
+            <h2>💡 Estrategia Digital</h2>
+            <div class="strategy-grid">
+                <div class="strategy-card">
+                    <h3>Embudo de Conversión</h3>
+                    <div class="funnel">
+                        <div class="funnel-step">
+                            <strong>1. Guía Gratuita</strong>
+                            <span>Código: "vampiro" → Descuento libro</span>
+                        </div>
+                        <div class="funnel-step">
+                            <strong>2. Libro "Cinco Pasos"</strong>
+                            <span>Código: "pasos" → Descuento encuentro</span>
+                        </div>
+                        <div class="funnel-step">
+                            <strong>3. Encuentro Personal</strong>
+                            <span>Conversión final</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="strategy-card">
+                    <h3>Identidad Visual</h3>
+                    <ul class="visual-identity">
+                        <li><span class="color-dot" style="background: #B8A4D9;"></span> Violeta/Lila principal</li>
+                        <li><span class="color-dot" style="background: #A8BFA0;"></span> Sage green secundario</li>
+                        <li><span class="color-dot" style="background: #E8DCC8;"></span> Beige complementario</li>
+                        <li>📝 Consistencia en feed y metáforas</li>
+                        <li>🎨 Asociación color = marca</li>
+                    </ul>
+                </div>
+                <div class="strategy-card">
+                    <h3>Contenido Redes</h3>
+                    <ul>
+                        <li>✓ Hooks al inicio ("¿sabías qué?", "tres secretos")</li>
+                        <li>✓ Música en tendencia obligatoria</li>
+                        <li>✓ Reels fijos: presentación + psicología movimiento</li>
+                        <li>✓ Historias orgánicas aspiracionales</li>
+                        <li>✓ Posicionamiento: "divulgadora" como keyword</li>
+                    </ul>
+                </div>
+                <div class="strategy-card">
+                    <h3>Automatización IA</h3>
+                    <ul>
+                        <li>🤖 Sora 2: clonación de voz Patricia</li>
+                        <li>📹 Videos automáticos con voz en off</li>
+                        <li>📊 Test generados desde contenido libros</li>
+                        <li>📱 Content para reels desde material escrito</li>
+                        <li>🎬 YouTube automatizado post-web</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Task Modal -->
+    <div class="modal" id="taskModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Nueva Tarea</h3>
+                <button class="close-btn" id="closeModal">&times;</button>
+            </div>
+            <form id="taskForm">
+                <div class="form-group">
+                    <label for="taskTitle">Título *</label>
+                    <input type="text" id="taskTitle" required placeholder="Ej: Actualizar PDFs con códigos de descuento">
+                </div>
+                <div class="form-group">
+                    <label for="taskDescription">Descripción</label>
+                    <textarea id="taskDescription" rows="3" placeholder="Detalles adicionales sobre la tarea..."></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="taskResponsible">Responsable *</label>
+                        <select id="taskResponsible" required>
+                            <option value="">Seleccionar...</option>
+                            <option value="Patricia Petrecca">Patricia Petrecca</option>
+                            <option value="Matias Benni">Matias Benni</option>
+                            <option value="Mario Eugenia">Mario Eugenia</option>
+                            <option value="Equipo">Equipo</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="taskPriority">Prioridad *</label>
+                        <select id="taskPriority" required>
+                            <option value="high">Alta</option>
+                            <option value="medium" selected>Media</option>
+                            <option value="low">Baja</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="taskDate">Fecha estimada</label>
+                        <input type="date" id="taskDate">
+                    </div>
+                    <div class="form-group">
+                        <label for="taskStatus">Estado *</label>
+                        <select id="taskStatus" required>
+                            <option value="pending" selected>Pendiente</option>
+                            <option value="in-progress">En progreso</option>
+                            <option value="completed">Completada</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" id="cancelBtn">Cancelar</button>
+                    <button type="submit" class="btn-primary">Guardar Tarea</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Sistema de Seguimiento - Proyecto Psi Pat Petrecca | Actualizado: <span id="lastUpdate"></span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
